@@ -1,7 +1,7 @@
 import requests
 
 def convertir_devise(montant, source="EUR", cible="USD"):
-    url = f"https://frankfurter.dev"
+    url = "https://frankfurter.dev"
     params = {"amount": montant, "from": source.upper(), "to": cible.upper()}
     
     try:
